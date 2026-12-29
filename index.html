@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarush Royzada — Computer Science Portfolio</title>
+    <meta name="description" content="Portfolio of Aarush Royzada, pursuing a Diploma in CSE and focused on web fundamentals, software development, and problem-solving.">
+    <meta name="theme-color" content="#F4F1EA">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Aarush Royzada — Portfolio">
+    <meta property="og:description" content="Diploma in CSE student focused on web development, software engineering, and algorithms.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Aarush Royzada — Portfolio">
+    <meta name="twitter:description" content="Diploma in CSE student focused on web development, software engineering, and algorithms.">
+
+    <!-- Inline SVG favicon (prevents 404 requests) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23171614'/%3E%3Ctext x='28' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23F4F1EA'%3EA%3C/text%3E%3Ccircle cx='48' cy='42' r='5' fill='%23B4381E'/%3E%3C/svg%3E">
+
+    <!-- Typography: Newsreader (editorial serif), Public Sans (body/UI), JetBrains Mono (indices) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Flag JS availability early for progressive enhancement without hiding content if JS fails -->
+    <script>
+        document.documentElement.classList.remove('no-js');
+        document.documentElement.classList.add('js');
+    </script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Masthead Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="wordmark" aria-label="Aarush Royzada home">
+                <span class="wordmark-name">Aarush Royzada</span><span class="wordmark-dot" aria-hidden="true">.</span>
+                <span class="wordmark-meta">My Portfolio</span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li><a href="#skills" class="nav-link"><span class="nav-index" aria-hidden="true">01</span>Skills</a></li>
+                    <li><a href="#about" class="nav-link"><span class="nav-index" aria-hidden="true">02</span>About</a></li>
+                    <li><a href="#contact" class="nav-link"><span class="nav-index" aria-hidden="true">03</span>Contact</a></li>
+                </ul>
+            </nav>
+
+            <button
+                type="button"
+                id="nav-toggle"
+                class="nav-toggle"
+                aria-expanded="false"
+                aria-controls="mobile-nav"
+                aria-label="Open menu"
+            >
+                <span class="nav-toggle-label" id="nav-toggle-label">Menu</span>
+                <i data-lucide="menu" class="icon-open" aria-hidden="true"></i>
+                <i data-lucide="x" class="icon-close" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="scroll-progress" aria-hidden="true">
+            <span class="scroll-progress-bar" id="scroll-progress-bar"></span>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Sheet & Backdrop -->
+    <div id="mobile-backdrop" class="mobile-backdrop" hidden></div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" inert>
+        <div class="mobile-nav-inner">
+            <p class="mobile-nav-eyebrow">Index</p>
+            <ul class="mobile-nav-list">
+                <li><a href="#skills" class="mobile-nav-link"><span class="mobile-nav-index">01</span>Skills &amp; Tech</a></li>
+                <li><a href="#about" class="mobile-nav-link"><span class="mobile-nav-index">02</span>About</a></li>
+                <li><a href="#contact" class="mobile-nav-link"><span class="mobile-nav-index">03</span>Contact</a></li>
+            </ul>
+            <div class="mobile-nav-foot">
+                <span class="mobile-nav-note">Diploma in CSE</span>
+                <a href="mailto:aarushroyzada25@gmail.com" class="mobile-nav-email">aarushroyzada25@gmail.com</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Editorial Masthead Hero -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container hero-grid">
+                <div class="hero-main">
+                    <p class="eyebrow hero-enter">
+                        <span class="eyebrow-rule" aria-hidden="true"></span>
+                        <span>Index 2026 &mdash; Diploma in CSE</span>
+                    </p>
+                    <h1 id="hero-heading" class="hero-title hero-enter">
+                        Aarush <em>Royzada</em>
+                    </h1>
+                    <p class="hero-lead hero-enter">
+                        Computer Science student focused on web fundamentals, software development, and data structures &amp; algorithms.
+                    </p>
+                    <p class="hero-sub hero-enter">
+                        Working with clean, dependable code across HTML, CSS, JavaScript, and GitHub.
+                    </p>
+                    <div class="hero-actions hero-enter">
+                        <a href="#skills" class="btn btn-primary">
+                            <span>View skills &amp; tech</span>
+                            <i data-lucide="arrow-down-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in touch</span>
+                        </a>
+                    </div>
+                </div>
+
+                <aside class="hero-ledger hero-enter" aria-label="Profile summary">
+                    <dl class="snapshot-list">
+                        <div class="snapshot-row">
+                            <dt>Degree</dt>
+                            <dd>
+                                Diploma in CSE
+                                <span class="status-tag">
+                                    <span class="status-dot" aria-hidden="true"></span>
+                                    Currently Pursuing
+                                </span>
+                            </dd>
+                        </div>
+                        <div class="snapshot-row">
+                            <dt>Core Stack</dt>
+                            <dd>HTML &middot; CSS &middot; JavaScript &middot; GitHub</dd>
+                        </div>
+                        <div class="snapshot-row">
+                            <dt>Focus Areas</dt>
+                            <dd>Full-Stack Dev, AI/ML, Data Structures &amp; Algorithms</dd>
+                        </div>
+                        <div class="snapshot-row">
+                            <dt>Outside Class</dt>
+                            <dd>Open-source contributions, frameworks &amp; AI/ML research</dd>
+                        </div>
+                    </dl>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Section 01: Skills & Tech -->
+        <section id="skills" class="section section-skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <div class="section-head">
+                    <div class="section-head-left">
+                        <p class="section-num">01</p>
+                        <h2 id="skills-heading" class="section-title">Skills &amp; Tech</h2>
+                    </div>
+                    <div class="section-head-right">
+                        <p class="section-intro">
+                            Core web technologies and version-control tooling I work with day to day.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="section-rule" aria-hidden="true"></div>
+
+                <ul class="skills-ledger">
+                    <li class="skill-row">
+                        <span class="skill-index" aria-hidden="true">01</span>
+                        <span class="skill-name">HTML</span>
+                        <span class="skill-role">Semantic Structure &amp; Markup</span>
+                        <span class="skill-icon" aria-hidden="true"><i data-lucide="file-code"></i></span>
+                    </li>
+                    <li class="skill-row">
+                        <span class="skill-index" aria-hidden="true">02</span>
+                        <span class="skill-name">CSS</span>
+                        <span class="skill-role">Responsive Layout &amp; Styling</span>
+                        <span class="skill-icon" aria-hidden="true"><i data-lucide="layout-template"></i></span>
+                    </li>
+                    <li class="skill-row">
+                        <span class="skill-index" aria-hidden="true">03</span>
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-role">Interactivity &amp; Client-Side Logic</span>
+                        <span class="skill-icon" aria-hidden="true"><i data-lucide="braces"></i></span>
+                    </li>
+                    <li class="skill-row">
+                        <span class="skill-index" aria-hidden="true">04</span>
+                        <span class="skill-name">GitHub</span>
+                        <span class="skill-role">Version Control &amp; Collaboration</span>
+                        <span class="skill-icon" aria-hidden="true"><i data-lucide="github"></i></span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 02: About -->
+        <section id="about" class="section section-about" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="section-head">
+                    <div class="section-head-left">
+                        <p class="section-num">02</p>
+                        <h2 id="about-heading" class="section-title">About</h2>
+                    </div>
+                </div>
+
+                <div class="section-rule" aria-hidden="true"></div>
+
+                <div class="about-grid">
+                    <div class="about-prose">
+                        <p class="about-lead">
+                            I'm a Computer Science student drawn to how software systems work beneath the surface &mdash; from algorithms and logic to the interfaces people use every day.
+                        </p>
+                        <p>
+                            My focus started with learning foundational code and grew into software development, data structures, and applied problem-solving. Outside coursework, I explore new frameworks, contribute to open-source projects, and read current work in AI and machine learning.
+                        </p>
+                        <p>
+                            I aim to write clean, maintainable code and build applications that are both practical and thoughtfully put together. I'm open to new challenges and opportunities to keep growing as an engineer.
+                        </p>
+                    </div>
+
+                    <dl class="about-ledger">
+                        <div class="about-ledger-row">
+                            <dt>
+                                <span class="about-item-num">01</span>
+                                Education
+                            </dt>
+                            <dd>
+                                <strong>Diploma in CSE</strong>
+                                <span class="about-ledger-note">Currently Pursuing</span>
+                            </dd>
+                        </div>
+                        <div class="about-ledger-row">
+                            <dt>
+                                <span class="about-item-num">02</span>
+                                Focus Areas
+                            </dt>
+                            <dd>Full-Stack Dev, AI/ML, Data Structures &amp; Algorithms</dd>
+                        </div>
+                        <div class="about-ledger-row">
+                            <dt>
+                                <span class="about-item-num">03</span>
+                                Goal
+                            </dt>
+                            <dd>Building software that solves real-world problems cleanly and reliably.</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 03: Contact -->
+        <section id="contact" class="section section-contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="section-head">
+                    <div class="section-head-left">
+                        <p class="section-num">03</p>
+                        <h2 id="contact-heading" class="section-title">Contact</h2>
+                    </div>
+                </div>
+
+                <div class="section-rule" aria-hidden="true"></div>
+
+                <div class="contact-grid">
+                    <div class="contact-main">
+                        <p class="contact-display">
+                            Open to new opportunities, collaborative projects, and conversations about <em>engineering</em>.
+                        </p>
+                        <p class="contact-body">
+                            Whether you have a question, want to collaborate, or just want to say hello, reach out directly by email.
+                        </p>
+                    </div>
+
+                    <div class="contact-actions">
+                        <div class="email-block">
+                            <span class="email-label">Direct Email</span>
+                            <div class="email-controls">
+                                <button
+                                    type="button"
+                                    id="copy-email-btn"
+                                    class="btn btn-primary"
+                                    data-email="aarushroyzada25@gmail.com"
+                                >
+                                    <i data-lucide="copy" class="copy-icon" aria-hidden="true"></i>
+                                    <i data-lucide="check" class="check-icon" aria-hidden="true"></i>
+                                    <span id="copy-email-label">aarushroyzada25@gmail.com</span>
+                                </button>
+                                <a href="mailto:aarushroyzada25@gmail.com" class="btn btn-secondary" id="mailto-link">
+                                    <span>Mail app</span>
+                                    <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                            <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+                        </div>
+
+                        <div class="social-ledger" aria-label="Social links">
+                            <span class="social-label">Profiles</span>
+                            <ul class="social-list">
+                                <li>
+                                    <a
+                                        href="https://github.com/aarushroyzada"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="social-item-live"
+                                        id="social-github"
+                                    >
+                                        <i data-lucide="github" aria-hidden="true"></i>
+                                        <span>GitHub</span>
+                                        <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a
+                                        href="https://www.linkedin.com/in/aarushroyzada/"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="social-item-live"
+                                        id="social-linkedin"
+                                    >
+                                        <i data-lucide="linkedin" aria-hidden="true"></i>
+                                        <span>LinkedIn</span>
+                                        <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-credit">Designed &amp; built by <strong>Aarush Royzada</strong></p>
+            <p class="footer-meta">&copy; 2026 &mdash; All rights reserved.</p>
+            <a href="#top" class="back-to-top">
+                <span>Back to top</span>
+                <i data-lucide="arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Pinned CDN Libraries (deferred, progressively enhanced) -->
+    <script defer src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js"></script>
+    <script defer src="script.js"></script>
+</body>
+</html>
